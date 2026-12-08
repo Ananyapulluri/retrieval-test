@@ -1,8 +1,8 @@
-   def days_in_week():
-       return 7
+def days_in_week():
+    return 7
 
-   def is_weekend(day_name):
-       return day_name in ("Saturday", "Sunday")
+def is_weekend(day_name):
+    return day_name in ("Saturday", "Sunday")
 
-   def months_in_year():
-       return 12
+def months_in_year():
+    return 12

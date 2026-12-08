@@ -1,8 +1,8 @@
-   def shout(text):
-       return text.upper() + "!"
+def shout(text):
+    return text.upper() + "!"
 
-   def whisper(text):
-       return text.lower() + "..."
+def whisper(text):
+    return text.lower() + "..."
 
-   def word_count(text):
-       return len(text.split())
+def word_count(text):
+    return len(text.split())
